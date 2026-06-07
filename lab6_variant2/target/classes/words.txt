@@ -1,0 +1,33 @@
+# Словарь для переводчика-тренажёра (Вариант 2)
+# Формат: английское_слово=русский_перевод
+
+apple=яблоко
+dog=собака
+cat=кошка
+house=дом
+water=вода
+sun=солнце
+book=книга
+table=стол
+window=окно
+friend=друг
+school=школа
+car=машина
+tree=дерево
+flower=цветок
+sky=небо
+night=ночь
+morning=утро
+bread=хлеб
+city=город
+computer=компьютер
+phone=телефон
+pen=ручка
+rain=дождь
+snow=снег
+river=река
+mountain=гора
+bird=птица
+fish=рыба
+chair=стул
+door=дверь
